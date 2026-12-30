@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MaterialMonitorSDK",
-            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/Material_monitor/nochina/1.0.3/MaterialMonitorSDK-1.0.3.zip",
-            checksum: "9e41fbb2bec8ce1a60b656025762f58e0395a039d7ee8cd87673278c15e833ff"
+            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/Material_monitor/nochina/1.0.4/MaterialMonitorSDK-1.0.4.zip",
+            checksum: "0c2c3ab2be2dd189bcbafa46b8ceb4d048c772ebda4dd3533b235e97c21cff8b"
         ),
         .target(
             name: "TPNMaterialMonitorSDKTarget",
@@ -26,7 +26,11 @@ let package = Package(
                 .linkedFramework("UIKit"),
                 .linkedFramework("Foundation"),
                 .linkedFramework("AVFoundation"),
-                .linkedFramework("WebKit"),
+                .linkedFramework("CoreImage"),
+                .linkedFramework("CoreVideo"),
+                .linkedFramework("CoreGraphics"),
+                .linkedFramework("QuartzCore"),
+                .linkedFramework("StoreKit"),
                 .linkedFramework("Network"),
                 .linkedFramework("CoreTelephony"),
                 .linkedLibrary("c++")
